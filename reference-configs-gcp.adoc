@@ -18,6 +18,7 @@ Google Cloud unterstützt verschiedene Cloud Volumes ONTAP Konfigurationen.
 
 
 
+[[supported-configurations-by-license]]
 == Unterstützte Konfigurationen nach Lizenz
 
 Cloud Volumes ONTAP ist in Google Cloud für Fehlertoleranz und unterbrechungsfreien Betrieb als Single-Node-System und als HA-Paar (High Availability) verfügbar.
@@ -166,6 +167,7 @@ NOTE: _Flash Cache_, High Write Mode und eine MTU von 8,896 sind Feature-abhäng
 ====
 
 
+[[supported-disk-sizes]]
 == Unterstützte Festplattengrößen
 
 In Google Cloud kann ein Aggregat bis zu 6 Festplatten enthalten, die vom gleichen Typ und derselben Größe sind. Folgende Festplattengrößen werden unterstützt:
@@ -182,6 +184,7 @@ In Google Cloud kann ein Aggregat bis zu 6 Festplatten enthalten, die vom gleich
 
 
 
+[[supported-regions]]
 == Unterstützte Regionen
 
 Informationen zur Unterstützung von Google Cloud-Regionen finden Sie unter https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes Regionen Weltweit"^].

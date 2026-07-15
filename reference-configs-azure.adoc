@@ -18,6 +18,7 @@ In Azure werden mehrere Cloud Volumes ONTAP Konfigurationen unterstützt.
 
 
 
+[[supported-configurations-by-license]]
 == Unterstützte Konfigurationen nach Lizenz
 
 Cloud Volumes ONTAP ist in Azure als Single-Node-System und als HA-Paar Nodes für Fehlertoleranz und unterbrechungsfreien Betrieb verfügbar.
@@ -28,6 +29,7 @@ Cloud Volumes ONTAP kann auf einer reservierten oder On-Demand-VM-Instanz beim C
 
 
 
+[[single-node-systems]]
 === Systeme mit einzelnen Nodes
 
 Bei der Implementierung von Cloud Volumes ONTAP als Single-Node-System in Azure können Sie aus den folgenden kapazitätsbasierten oder Node-basierten Lizenzierungskonfigurationen wählen.
@@ -225,6 +227,7 @@ Umgekehrt können Sie bei einer Implementierung von Cloud Volumes ONTAP auf eine
 ====
 
 
+[[ha-pairs]]
 === HA-Paare
 
 Sie können eine der folgenden Konfigurationen wählen, wenn Sie Cloud Volumes ONTAP als HA-Paar in Azure implementieren.
@@ -497,12 +500,14 @@ Hinweise:
 ====
 
 
+[[supported-disk-sizes]]
 == Unterstützte Festplattengrößen
 
 In Azure kann ein Aggregat bis zu 12 Festplatten enthalten, die vom gleichen Typ und derselben Größe sind.
 
 
 
+[[single-node-systems]]
 === Systeme mit einzelnen Nodes
 
 Systeme mit einem Node verwenden Azure Managed Disks. Folgende Festplattengrößen werden unterstützt:
@@ -545,6 +550,7 @@ Systeme mit einem Node verwenden Azure Managed Disks. Folgende Festplattengröß
 |===
 
 
+[[ha-pairs]]
 === HA-Paare
 
 HA-Paare verwenden von Azure gemanagte Festplatten. Der folgende Festplattentyp und -Größen werden unterstützt.
@@ -564,6 +570,7 @@ HA-Paare verwenden von Azure gemanagte Festplatten. Der folgende Festplattentyp 
 
 
 
+[[supported-regions]]
 == Unterstützte Regionen
 
 Informationen zur Unterstützung von Azure-Regionen finden Sie unter https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes Regionen Weltweit"^].
