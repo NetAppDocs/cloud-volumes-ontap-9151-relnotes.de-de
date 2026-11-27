@@ -859,4 +859,9 @@
   <block id="e8d9a2142b0c7a1f3d2dc09902d6391b" category="inline-link-macro">Sehen Sie sich die Liste der im P16-Patch behobenen Fehler an.</block>
   <block id="4c48453a05017f489f97fe11044140b5" category="paragraph"><block ref="839c9cf1c1e19f48d72f9cbebe658ee9" category="inline-link-macro-rx"></block>(Anmeldung auf der NetApp Support-Site erforderlich).</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe <block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
+  <block id="37f2682fe2c48d04188d6e9808301884" category="section-title">9.15.1 P20HF1 (2. November 2026)</block>
+  <block id="afd9db66a0590f8e8b253abed63059da" category="paragraph">Der 9.15.1 P20HF1 Patch ist jetzt für Cloud Volumes ONTAP für alle Cloud-Anbieter verfügbar. Dieser Patch ist mit dem ONTAP Hotfix für 9.15.1 kompatibel.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Für Ihre Cloud Volumes ONTAP Systeme erhalten Sie möglicherweise in der Console eine Aufforderung zum Upgrade auf diesen Hotfix. Dieser Hotfix wird jedoch nur unterstützt, wenn die Version des Console Agent 4.12.0 oder höher ist. Wenn die Version des Console Agent älter als 4.12.0 ist, kann die Aufforderung ignoriert werden.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console Agent 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
